@@ -1,0 +1,24 @@
+{
+  "name": "kafka-demo-1",
+  "version": "1.0.0",
+  "description": "<!-- CR-4YDK2TpuVF-9dDhdZ5g -->",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rauniksingh/node-kafka-demo-1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rauniksingh/node-kafka-demo-1/issues"
+  },
+  "homepage": "https://github.com/rauniksingh/node-kafka-demo-1#readme",
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}
